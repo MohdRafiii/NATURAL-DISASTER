@@ -1,0 +1,13 @@
+{
+  "class_names": [
+    "cyclone",
+    "earthquake",
+    "flood",
+    "wildfire"
+  ],
+  "img_size": [
+    224,
+    224
+  ],
+  "tf_version": "2.21.0"
+}
